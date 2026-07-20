@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Sukoyyy-media</title>
+
+<style>
+body{
+    margin:0;
+    background:#f4f4f4;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.wrap{
+    text-align:center;
+}
+
+video{
+    display:block;
+    margin:auto;
+    max-width:95vw;
+    max-height:85vh;
+    width:auto;
+    height:auto;
+    background:#000;
+    border-radius:8px;
+}
+
+.banner{
+    margin-bottom:20px;
+    text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="wrap">
+
+<div class="banner">
+
+<script src="https://agingsurroundspecific.com/83/d9/43/83d9430730df5312d475f613817af347.js"></script>
+
+</div>
+
+<video id="video" controls autoplay playsinline></video>
+
+</div>
+
+<script>
+
+const id = new URLSearchParams(window.location.search).get("id");
+
+if (!id) {
+
+    document.title = "Video";
+    document.body.innerHTML = "<h2>Video tidak ditemukan</h2>";
+
+} else {
+
+    // Ubah judul tab menjadi "Video - ID"
+    document.title = `VIDEOY - ${id}`;
+
+    // Set sumber video
+    document.getElementById("video").src = `https://cdn2.videy.co/${id}.mp4`;
+
+}
+
+</script>
+   <!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4939965,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4939965&101" alt="hidden hit counter" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+
+</body>
+</html>
